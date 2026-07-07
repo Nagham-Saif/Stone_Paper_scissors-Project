@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Stone_Paper_Scissors Project/Stone_Paper_Scissors Project.vcxproj" />
+</Solution>
